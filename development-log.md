@@ -1,9 +1,8 @@
 ### October 26, 2018
 * Literature review: [JPMorgan Big Data and AI Strategies](http://valuesimplex.com/articles/JPM.pdf)
-* Case 1: Using Twitter Sentiment to trade S&P 500 (iSentiment)
-* Case 2: Using News Sentiment to trade Bonds, Currencies and Commodities
-* Report link: 
-
+* Case 1: Using Twitter Sentiment to trade S&P 500 ([iSentiment](http://isentium.com/))
+* Case 2: Using News Sentiment to trade Bonds, Currencies and Commodities ([RavenPack](https://www.ravenpack.com/))
+ 
 ### October 25, 2018
 * uploaded data to cloud
 * data curation and basic examination of data
