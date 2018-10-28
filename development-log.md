@@ -6,6 +6,7 @@ I. Market Data Analysis:
 * All the timestamps are of the same time at 22:00:00, meaning they are End-of-Day data. Thus when processing each entry, we can take all news at this date to be known.
 * The raw open/close prices are not adjusted with stock splits/dividends (e.g. Apple stock split). If we are using raw price data, take care. 
 * Summary statistics of market price data are calculated. There is also summary across all the names.
+
 II. News Data Analysis:
 * Each items in the dataframe **DOES NOT** correspond to a news feed, but to a (news,asset) combination. This means that if a piece of news mentioned 10 companies, it will appear 10 times instead of once. It is because each asset has different relevance value in the same news.
 
