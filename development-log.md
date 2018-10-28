@@ -1,3 +1,7 @@
+### October 27, 2018
+* Exploratory data analysis for market and news data ([see this notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/master/Two%20Sigma%20EDA%20by%20George.ipynb)), here is the key findings:
+
+
 ### October 26, 2018
 * Literature review: [JPMorgan Big Data and AI Strategies](http://valuesimplex.com/articles/JPM.pdf)
 * Case 1 (pp. 32): Using Twitter Sentiment to trade S&P 500 ([iSentiment](http://isentium.com/))
