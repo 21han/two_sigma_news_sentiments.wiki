@@ -12,7 +12,12 @@ II. News Data Analysis:
 * Each items in the dataframe **DOES NOT** correspond to a news feed, but to a (news,asset) combination. This means that if a piece of news mentioned 10 companies, it will appear 10 times instead of once. It is because each asset has different relevance value in the same news.
 * There are 6340206 sourceId's. However, this information is hard to interpret. 
 * For urgency, 1 mean alert, 3 means article, what does 2 mean?
-* The "takeSequence" variable is also suspicious. If we interpret it as number of times the same news appears, it makes little sense that some news appears 97 times (the maximum number of "takeSequence" in the data).
+* The "takeSequence" variable is also suspicious. If we interpret it as number of times the same news appears, it makes little sense that some news appears 97 times (the maximum number of "takeSequence" in the data, whose headline is 'BSE Block Deal ICICI Bank 200000 shares at 1098.80 INR  <ICBK.BO>').
+* [headlineTag](https://customers.reuters.com/community/fixedincome/hints/headline.aspx) would be useful for weighting different news.
+* alerts only have headline, so the "bodySize" of alerts are zero.
+* Some news feed mentions many companies (up to 43). For example, [U.S. research roundup](https://www.reuters.com/article/research-us-idUSL3N12U3BS20151030), where analyst recommendations are summarized in one article. In this case, however, it is not possible to include all the company names in the headline.
+* The majority (94.5%) of news are about specific companies rather general economy situation.
+* Topic codes are useful for **classifying news feeds**. For detailed information, see [Reuter Codes](https://customers.reuters.com/training/trainingCRMdata/promo_content/ReutersCodes.pdf) and [Topic Codes](https://liaison.reuters.com/tools/topic-codes)
 
 
 
