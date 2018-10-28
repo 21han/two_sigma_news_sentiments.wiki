@@ -1,5 +1,6 @@
 ### October 27, 2018
-**Exploratory data analysis for market and news data** ([see this notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/master/Two%20Sigma%20EDA%20by%20George.ipynb)), below are the key findings/points to discuss.
+**Exploratory data analysis for market and news data** ([see this notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/master/Two%20Sigma%20EDA%20by%20George.ipynb)).   
+Below are the key findings/points to discuss.
 
 I. Market Data Analysis:
 * One assetName can correspond to several assetCode's, e.g. Wendys Co: ['TRYb.N', 'WEN.N', 'WEN.O']
@@ -23,7 +24,7 @@ II. News Data Analysis:
 * The "relevance" measure has a correlation of 60.72% with the relevant ratio, defined as “sentimentWordCount" divided by "wordCount".
 * Novelty data have very long right tail and are non-normal. We need to refer to its detailed information to see if any kinds of transformation is needed. 
 
-**Literature**
+**Literature**    
 I found the following two references very helpful, both written by Thomson Reuter lead research scientist Jacob Sisk: [Event Driven Trading and the "New News"](https://www.researchgate.net/profile/David_Leinweber2/publication/270123632_Event-Driven_Trading_and_the_New_News/links/00b49514bc8da711c3000000/Event-Driven-Trading-and-the-New-News.pdf) and Chapter 6 "Relating news analytics to stock returns" of [Handbook of News Analytics in Finance](https://s3.amazonaws.com/academia.edu.documents/42537136/News_Analytics_in_Finance_2011.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1540761112&Signature=EPwalYGni06m6PdX4lf0XGMnzoU%3D&response-content-disposition=inline%3B%20filename%3DNews_Analytics_in_Finance_2011.pdf#page=177). Most importantly, these papers discuss the same measures in our dataset, for example: **News Intensity** ("volume" in our data), **Relevance, Sentiment and Novelty**. So please take some time to read these articles.
 
 
