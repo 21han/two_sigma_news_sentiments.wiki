@@ -1,5 +1,6 @@
 ### October 27, 2018
-Exploratory data analysis for market and news data ([see this notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/master/Two%20Sigma%20EDA%20by%20George.ipynb)), below are the key findings.
+Exploratory data analysis for market and news data ([see this notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/master/Two%20Sigma%20EDA%20by%20George.ipynb)), below are the key findings/points to discuss.
+
 I. Market Data Analysis:
 * One assetName can correspond to several assetCode's, e.g. Wendys Co: ['TRYb.N', 'WEN.N', 'WEN.O']
 * There are 110 out of 3780 assetCode's without known assetName's (assetName set to be Unknown).
@@ -9,6 +10,9 @@ I. Market Data Analysis:
 
 II. News Data Analysis:
 * Each items in the dataframe **DOES NOT** correspond to a news feed, but to a (news,asset) combination. This means that if a piece of news mentioned 10 companies, it will appear 10 times instead of once. It is because each asset has different relevance value in the same news.
+* There are 6340206 sourceId's. However, this information is hard to interpret. 
+* For urgency, 1 mean alert, 3 means article, what does 2 mean?
+* The "takeSequence" variable is also suspicious. If we interpret it as number of times the same news appears, it makes little sense that some news appears 97 times (the maximum number of "takeSequence" in the data).
 
 
 
