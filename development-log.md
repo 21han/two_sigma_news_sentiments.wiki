@@ -1,8 +1,12 @@
 ### October 27, 2018
 Exploratory data analysis for market and news data ([see this notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/master/Two%20Sigma%20EDA%20by%20George.ipynb)), here is the key findings:
+Market Data Analysis:
 * One assetName can correspond to several assetCode's, e.g. Wendys Co: ['TRYb.N', 'WEN.N', 'WEN.O']
 * There are 110 out of 3780 assetCode's without known assetName's (assetName set to be Unknown).
-* All the timestamps are of the same time at 22:00:00, meaning they are End-of-Day data. Thus when processing each entry, we can 
+* All the timestamps are of the same time at 22:00:00, meaning they are End-of-Day data. Thus when processing each entry, we can take all news at this date to be known.
+* The raw open/close prices are not adjusted with stock splits/dividends (e.g. Apple stock split). If we are using raw price data, take care. 
+* Summary statistics of market price data are calculated. There is also summary across all the names.
+
 
 
 
