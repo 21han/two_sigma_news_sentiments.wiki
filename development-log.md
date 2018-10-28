@@ -1,6 +1,9 @@
 ### October 27, 2018
-* Exploratory data analysis for market and news data ([see this notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/master/Two%20Sigma%20EDA%20by%20George.ipynb)), here is the key findings:
-** 
+Exploratory data analysis for market and news data ([see this notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/master/Two%20Sigma%20EDA%20by%20George.ipynb)), here is the key findings:
+* One assetName can correspond to several assetCode's, e.g. Wendys Co: ['TRYb.N', 'WEN.N', 'WEN.O']
+* There are 110 out of 3780 assetCode's without known assetName's (assetName set to be Unknown).
+* All the timestamps are of the same time at 22:00:00, meaning they are End-of-Day data. Thus when processing each entry, we can 
+
 
 
 ### October 26, 2018
