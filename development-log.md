@@ -1,5 +1,5 @@
 ### October 27, 2018
-Exploratory data analysis for market and news data ([see this notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/master/Two%20Sigma%20EDA%20by%20George.ipynb)), below are the key findings/points to discuss.
+**Exploratory data analysis for market and news data** ([see this notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/master/Two%20Sigma%20EDA%20by%20George.ipynb)), below are the key findings/points to discuss.
 
 I. Market Data Analysis:
 * One assetName can correspond to several assetCode's, e.g. Wendys Co: ['TRYb.N', 'WEN.N', 'WEN.O']
@@ -17,7 +17,15 @@ II. News Data Analysis:
 * alerts only have headline, so the "bodySize" of alerts are zero.
 * Some news feed mentions many companies (up to 43). For example, [U.S. research roundup](https://www.reuters.com/article/research-us-idUSL3N12U3BS20151030), where analyst recommendations are summarized in one article. In this case, however, it is not possible to include all the company names in the headline.
 * The majority (94.5%) of news are about specific companies rather general economy situation.
-* Topic codes are useful for **classifying news feeds**. For detailed information, see [Reuter Codes](https://customers.reuters.com/training/trainingCRMdata/promo_content/ReutersCodes.pdf) and [Topic Codes](https://liaison.reuters.com/tools/topic-codes)
+* Topic codes are useful for **classifying news feeds**. For detailed information, see [Reuter Codes](https://customers.reuters.com/training/trainingCRMdata/promo_content/ReutersCodes.pdf) and [Topic Codes](https://liaison.reuters.com/tools/topic-codes).
+* The majority of news feed mentions relevant assets either at beginning or in the end. The indicates that we **CANNOT** use a linear form of "firstMentionPosition", but should conduct some transform.
+* The sentimentClass is **quite balanced**, with negative, neutral, positive counts: 2813011, 2899088 and 3616651.
+* The "relevance" measure has a correlation of 60.72% with the relevant ratio, defined as “sentimentWordCount" divided by "wordCount".
+* Novelty data have very long right tail and are non-normal. We need to refer to its detailed information to see if any kinds of transformation is needed. 
+
+**Literature**
+I found the following two references very helpful, both written by Thomson Reuter lead research scientist Jacob Sisk: [Event Driven Trading and the "New News"](https://www.researchgate.net/profile/David_Leinweber2/publication/270123632_Event-Driven_Trading_and_the_New_News/links/00b49514bc8da711c3000000/Event-Driven-Trading-and-the-New-News.pdf) and Chapter 6 "Relating news analytics to stock returns" of [Handbook of News Analytics in Finance](https://s3.amazonaws.com/academia.edu.documents/42537136/News_Analytics_in_Finance_2011.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1540761112&Signature=EPwalYGni06m6PdX4lf0XGMnzoU%3D&response-content-disposition=inline%3B%20filename%3DNews_Analytics_in_Finance_2011.pdf#page=177). Most importantly, these papers discuss the same measures in our dataset, for example: **News Intensity** ("volume" in our data), **Relevance, Sentiment and Novelty**. So please take some time to read these articles.
+
 
 
 
