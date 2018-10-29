@@ -1,4 +1,7 @@
 ### October 28, 2018
+
+The final response is to predict returnsOpenNextMktres10. It is not about direction, but about timing.
+
 **Exploratory data analysis** ([see this notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/master/Two%20Sigma%20EDA%20by%20George.ipynb)).   
 Below are the key findings/points to discuss.
 
