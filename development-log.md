@@ -36,7 +36,9 @@ Other interesting topics in the book are:
 * pp.25: description of how topic code lists are formed using concentration of words.    
 * pp.102: using Monte Carlo to determine the significance of t-statistics in event studies. Should be useful in ruling out false positives.   
 * pp.163: Portfolio simulation in calendar days.     
-* pp.170: Future research directions which are not fully exploited: (1) **sentiment surprise** (people take a long time to process complex and ambiguous new information, 'surprise' sentiment changes should induce sufficient cognitive dissonance to justify a hunt for alpha); (2) **topic codes** (a reasonable hypothesis that people pay more or less attention to more or less popular products, and have differing reactions to stories of differing product types); (3) **story linkage** (build classifiers for news that is self-consistent with respect to bullish or bearish sentiment about a given stock, vs. news that induces confusion in its readers as it unfolds).
+* pp.170: Future research directions which are not fully exploited: (1) **sentiment surprise** (people take a long time to process complex and ambiguous new information, 'surprise' sentiment changes should induce sufficient cognitive dissonance to justify a hunt for alpha); (2) **topic codes** (a reasonable hypothesis that people pay more or less attention to more or less popular products, and have differing reactions to stories of differing product types); (3) **story linkage** (build classifiers for news that is self-consistent with respect to bullish or bearish sentiment about a given stock, vs. news that induces confusion in its readers as it unfolds).    
+* pp.219: discussion of news flow (timeliness, independece, etc.)   
+* pp.224: **designing a trading strategy** (need further investigation).
 
 
 
