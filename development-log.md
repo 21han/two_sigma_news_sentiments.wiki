@@ -17,6 +17,7 @@ II. News Data Analysis:
 * There are 6340206 sourceId's. However, this information is hard to interpret. 
 * For urgency, 1 mean alert, 3 means article, what does 2 mean?
 * The "takeSequence" variable is also suspicious. If we interpret it as number of times the same news appears, it makes little sense that some news appears 97 times (the maximum number of "takeSequence" in the data, whose headline is 'BSE Block Deal ICICI Bank 200000 shares at 1098.80 INR  <ICBK.BO>').
+* update: Sequence number of this alert/take in this story—set to 1 for the first and incremented by 1 for each subsequent alert/take in the story. This can help determine if the item is the second alert or third update to a story, for example.
 * [headlineTag](https://customers.reuters.com/community/fixedincome/hints/headline.aspx) would be useful for weighting different news.
 * alerts only have headline, so the "bodySize" of alerts are zero.
 * Some news feed mentions many companies (up to 43). For example, [U.S. research roundup](https://www.reuters.com/article/research-us-idUSL3N12U3BS20151030), where analyst recommendations are summarized in one article. In this case, however, it is not possible to include all the company names in the headline.
