@@ -31,6 +31,12 @@ II. News Data Analysis:
 **Literature**    
 I found the following two references very helpful, both written by Thomson Reuter lead research scientist Jacob Sisk: [Event Driven Trading and the "New News"](https://www.researchgate.net/profile/David_Leinweber2/publication/270123632_Event-Driven_Trading_and_the_New_News/links/00b49514bc8da711c3000000/Event-Driven-Trading-and-the-New-News.pdf) and Chapter 6 "Relating news analytics to stock returns" of [Handbook of News Analytics in Finance](https://s3.amazonaws.com/academia.edu.documents/42537136/News_Analytics_in_Finance_2011.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1540761112&Signature=EPwalYGni06m6PdX4lf0XGMnzoU%3D&response-content-disposition=inline%3B%20filename%3DNews_Analytics_in_Finance_2011.pdf#page=177).    
 Most importantly, these papers discuss the same measures in our dataset, for example: **News Intensity** ("volume" in our data), **Relevance, Sentiment and Novelty**. So please take some time to read these articles.
+**Detailed definition of Reuters news feed** can be found on pp.25 - pp.29 in the book.    
+Other interesting topics in the book are:    
+* pp.25: description of how topic code lists are formed using concentration of words.    
+* pp.102: using Monte Carlo to determine the significance of t-statistics in event studies. Should be useful in ruling out false positives.   
+* pp.163: Portfolio simulation in calendar days.     
+* pp.170: Future research directions which are not fully exploited: (1) sentiment surprise (people take a long time to process complex and ambiguous new information, 'surprise' sentiment changes should induce sufficient cognitive dissonance to justify a hunt for alpha); (2) 
 
 
 
