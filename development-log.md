@@ -1,3 +1,7 @@
+### October 31, 2018
+
+Please checkout my jupyter notebook for details. First, `git pull` from master. Second, place your data into the root directory of the project folder. Third, run all the code. Some of the visualizations are done using `plotly` therefore, make sure you have all necessary packages installed. Two key findings from EDA: 1. we need to take care of the life span of asset. 2. we need to remove outliers. 3. exploring sense embedding or topic modeling for sentiment driven strategy. 
+
 ### October 28, 2018
 
 The final response is to predict returnsOpenNextMktres10. It's not about direction, but about timing.
