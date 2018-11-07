@@ -1,5 +1,5 @@
 ### November 6, 2018
-Read documents on applying NLP and sentiment analysis to ECB statements. Should also be useful for Equity Research.
+Read documents on applying NLP and sentiment analysis to ECB statements (APG-JPM co-creation). Should also be useful for Equity Research.
 
 ### October 31, 2018
 
