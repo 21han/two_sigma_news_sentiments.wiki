@@ -1,15 +1,15 @@
 ### November 20, 2018
-## George's recommended research papers:
+#### George's recommended research papers:
 * Khedr, A.E. and Yaseen, N., 2017. Predicting stock market behavior using data mining technique and news sentiment analysis. International Journal of Intelligent Systems and Applications, 9(7), p.22.
 * Ding, X., Zhang, Y., Liu, T. and Duan, J., 2016. Knowledge-driven event embedding for stock prediction. In Proceedings of COLING 2016, the 26th International Conference on Computational Linguistics: Technical Papers (pp. 2133-2142).
 * Leinweber, D. and Sisk, J., 2011. Event driven trading and the'new news'.   
-Other references worth attention:
+#### Other references worth attention:
 * (Survey) Nassirtoussi, A.K., Aghabozorgi, S., Wah, T.Y. and Ngo, D.C.L., 2014. Text mining for market prediction: A systematic review. Expert Systems with Applications, 41(16), pp.7653-7670.
 * (Survey) De Fortuny, E.J., De Smedt, T., Martens, D. and Daelemans, W., 2014. Evaluating and understanding text-based stock price prediction models. Information Processing & Management, 50(2), pp.426-441.
 * Ding, X., Zhang, Y., Liu, T. and Duan, J., 2015, July. Deep learning for event-driven stock prediction. In Ijcai (pp. 2327-2333).
 * Ding, X., Zhang, Y., Liu, T. and Duan, J., 2014. Using structured events to predict stock price movement: An empirical investigation. In Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP) (pp. 1415-1425).
 * Xie, B., Passonneau, R.J., Wu, L. and Creamer, G.G., 2013. Semantic frames to predict stock price movement.   
-Criteria for selecting the papers:
+#### Criteria for selecting the papers:
 * Relevant dataset: all these papers use Thomson Reuters news data
 * Up-to-date: these are latest papers on this topic
 * Viability: these papers provide detailed description of the modelling procedure
