@@ -1,5 +1,5 @@
 ### November 20, 2018
-George's recommended research papers:
+## George's recommended research papers:
 * Khedr, A.E. and Yaseen, N., 2017. Predicting stock market behavior using data mining technique and news sentiment analysis. International Journal of Intelligent Systems and Applications, 9(7), p.22.
 * Ding, X., Zhang, Y., Liu, T. and Duan, J., 2016. Knowledge-driven event embedding for stock prediction. In Proceedings of COLING 2016, the 26th International Conference on Computational Linguistics: Technical Papers (pp. 2133-2142).
 * Leinweber, D. and Sisk, J., 2011. Event driven trading and the'new news'.   
