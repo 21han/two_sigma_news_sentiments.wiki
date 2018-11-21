@@ -1,5 +1,3 @@
-
-### November 20, 2018
 ### November 20, 2018
 #### Sector Specific Topic (Sense) Modeling
 
