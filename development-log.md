@@ -1,4 +1,22 @@
+
 ### November 20, 2018
+### November 20, 2018
+#### Sector Specific Topic (Sense) Modeling
+
+![Development Flow](https://image.ibb.co/eoEpKq/Wechat-IMG92.png)
+
+#### Strategy
+Use `subject` or other relevant column information to partition news data into different sectors. For each sector, compute the top `k` topics or senses with highest correlation with high or negative return. Parameter `k` should be optimized later for sharp ratio. Therefore, fix one sector, we now have a topic matrix with each one being a categorical variable. The label is obtained using the diagram on the left. With the topic (sense) matrix, we then start modeling part (CNN, RF, LighGBM, RF whatever). 
+
+#### Optimizations
++ semantic optimization to project words with similar meanings into one bin
++ sector optimization, there could be multiple ways to dividing sector and we can increase our feature dimensions with more potential predictors. 
+
+### Reference:
+[Bloomberg Events Driven Feeds](https://data.bloomberglp.com/promo/sites/12/775406973_EDFDemystifyingNewsFeedWhitepaper.pdf?elqTrackId=43c75447041a4eb0847f078e58dbf7b4&elqTrack=true)
+
+-Zihan
+
 #### Sandy's work until Nov. 29:
 * Split the 10-day forward looking returns into 3 classes, which are reasonably evenly distributed
 * For every stock's daily data, come up with a systematic way to construct feature vectors of fixed length
