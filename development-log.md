@@ -1,4 +1,7 @@
 ### November 20, 2018
+#### Sandy's work until Nov. 29:
+* Split the 10-day forward looking returns into 3 classes, which are reasonably evenly distributed
+* For every stock's daily data, come up with a systematic way to construct feature vectors of fixed length
 #### Papers mentioned in the meeting (George):
 * Bun, J., Bouchaud, J.P. and Potters, M., 2017. Cleaning large correlation matrices: tools from random matrix theory. Physics Reports, 666, pp.1-109.
 * Lopez de Prado, M., 2016. Building diversified portfolios that outperform out-of-sample.
