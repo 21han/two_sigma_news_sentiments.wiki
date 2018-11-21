@@ -1,4 +1,8 @@
 ### November 20, 2018
+#### Papers mentioned in the meeting (George):
+* Bun, J., Bouchaud, J.P. and Potters, M., 2017. Cleaning large correlation matrices: tools from random matrix theory. Physics Reports, 666, pp.1-109.
+* Lopez de Prado, M., 2016. Building diversified portfolios that outperform out-of-sample.
+* Morokoff, W., 1998. The Brownian bridge em algorithm for covaraince estimation with missing data. Journal of Computational Finance, 2, pp.75-100.
 #### George's recommended research papers:
 * Khedr, A.E. and Yaseen, N., 2017. Predicting stock market behavior using data mining technique and news sentiment analysis. International Journal of Intelligent Systems and Applications, 9(7), p.22.
 * Ding, X., Zhang, Y., Liu, T. and Duan, J., 2016. Knowledge-driven event embedding for stock prediction. In Proceedings of COLING 2016, the 26th International Conference on Computational Linguistics: Technical Papers (pp. 2133-2142).
