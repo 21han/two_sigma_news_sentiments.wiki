@@ -20,7 +20,8 @@
 * Robust Optimization: achieve a more balanced and smoothed portfolio     
 * Gaussian Assumption: a key limitation of BL model, could be mitigated by robust optimization or use of other dispersion based risk measures, expected tail loss (ETL) or CVaR    
 * Stochastic restarts can be used to protect against solution degeneracy     
-* Market Implied Equilibrium Return: difficult for our project. Maybe use historical average return up to testing period
+* Market Implied Equilibrium Return: difficult for our project. Maybe use historical average return up to testing period   
+* Estimation of Covariance Matrix: **to be added**
       
 
 
