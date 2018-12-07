@@ -1,6 +1,18 @@
 ### December 7, 2018
 #### Meeting Schedule
-##### Alpha (Factor) Model
+##### Alpha (Factor) Model - Classical Smart Beta Approach
+* Rank and Demeaning: calculate factor percentile over the universe, convert into z-score, then subtract sector average
+* Return Neutralization: because we are forecasting excess return, the dependent variable should be neutralized with respect to universe and sector   
+* Sector Distinction: may fit factor model first on universe then on specific sectors, finally average the coefficients (can try 50/50 or 33/67, results not very sensitive to weight)     
+* Momentum Calculation: slope of regression of logged price series and t-statistics of slope coefficients of log prices (can also apply to volume)
+* Treatment of Multicollinearity: should check the correlation between factors to avoid multicolliearity. Method: set bounds by expert judgement on factor coefficients, LASSO or ridge regression     
+* VIF: another check of multicollinearity, VIF too large->unstable estimate->high turnover and low net-cost performance (chosen threshold: 5)      
+* Bet Sizing: ideally should weigh each stock in quintile portfolio to the expected bet during alpha testing         
+* Factor Timing: can use value spread (Q1 return divided by Q5 return) as a timing factor      
+* Alpha Model Assessment: use quintile spread cumulative return to assess the alpha model. This is assessment of the alpha signal, not necessarily indicative of the final portfolio performance
+* Information Coefficient: IC measures the relationship between forecasted return and realized return; IR = IC * N, where IR is the information ratio (performance measure for active management) and N is the number of investable assets    
+* Other performance measures: rolling hit ratio (frequency of Q1 beating Q5) of quintile spread
+
 
 ### November 20, 2018
 #### Sector Specific Topic (Sense) Modeling
