@@ -14,7 +14,14 @@
 * Other performance measures: rolling hit ratio (frequency of Q1 beating Q5) of quintile spread
 
 ##### Portfolio Optimization Model
-* Risk Aversion Coefficient (kappa): must be provided by the user, for more details see [Goldfarb and Iyengar (2003)](https://pdfs.semanticscholar.org/716e/3caebc713772e0ded4eeb53b435b8f5646cf.pdf)
+* Risk Aversion Coefficient (kappa): must be provided by the user, for more details see [Goldfarb and Iyengar (2003)](https://pdfs.semanticscholar.org/716e/3caebc713772e0ded4eeb53b435b8f5646cf.pdf)      
+* Limitations of Mean Variance Optimization: unintuitive, highly-concentrated portfolios, input sensitivity, and estimation error maximization    
+* Black-Litterman Model is a mitigant to the abovementioned uncertainties, [see reference](https://s3.amazonaws.com/academia.edu.documents/38047019/1990.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1544212342&Signature=5B0YoiKRO2fh5KHue2xH0w%2BBcGc%3D&response-content-disposition=inline%3B%20filename%3DAsset_Allocation.pdf)     
+* Robust Optimization: achieve a more balanced and smoothed portfolio     
+* Gaussian Assumption: a key limitation of BL model, could be mitigated by robust optimization or use of other dispersion based risk measures, expected tail loss (ETL) or CVaR    
+* Stochastic restarts can be used to protect against solution degeneracy     
+* Market Implied Equilibrium Return: difficult for our project. Maybe use historical average return up to testing period
+      
 
 
 ### November 20, 2018
