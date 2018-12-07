@@ -1,3 +1,7 @@
+### December 7, 2018
+#### Meeting Schedule
+##### Alpha (Factor) Model
+
 ### November 20, 2018
 #### Sector Specific Topic (Sense) Modeling
 
