@@ -13,6 +13,9 @@
 * Information Coefficient: IC measures the relationship between forecasted return and realized return; IR = IC * N, where IR is the information ratio (performance measure for active management) and N is the number of investable assets    
 * Other performance measures: rolling hit ratio (frequency of Q1 beating Q5) of quintile spread
 
+##### Portfolio Optimization Model
+* Risk Aversion Coefficient (kappa): must be provided by the user, for more details see [Goldfarb and Iyengar (2003)](https://pdfs.semanticscholar.org/716e/3caebc713772e0ded4eeb53b435b8f5646cf.pdf)
+
 
 ### November 20, 2018
 #### Sector Specific Topic (Sense) Modeling
