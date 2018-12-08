@@ -1,3 +1,34 @@
+### December 8, 2018
+#### Development Plan
+George and I(Zihan) have discussed briefly in the morning (Saturday). The current focus should be on building good features. When examining a single factor predicting power, let's use the following code (George's [notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/69e58ea77b29ccb0c9b3dd0dcc45260f32f8fce2/Two%20Sigma%20Competition%20-%20Technical%20Analysis.ipynb) contains more details):
+
+```python
+# Calculate the returns and Sharpe ratio of long-short portfolio for a single factor 
+def backtest_single_score( score, num_group = 5, offset = 0 ):
+    returns = []
+    for i in range(offset,len(count_list)):
+        try:
+            l = partition_rows[i]
+            r = partition_rows[i+1]
+            stock_ret_i = market_train_df['returnsOpenNextMktres10'][l:r]
+            score_i = score[l:r]
+            index_i = np.argsort(score_i)+l
+            tradeable_ret_i = stock_ret_i*market_train_df['universe'][l:r]
+            port_ret_i = np.mean(tradeable_ret_i[index_i[-(r-l)//num_group:]])-np.mean(tradeable_ret_i[index_i[:(r-l)//num_group]])
+            returns.append(port_ret_i)
+        except:
+            pass
+    print("Sharpe ratio:",np.mean(returns)/np.std(returns))
+    return returns,np.mean(returns)/np.std(returns)
+```
+Also, we do not need to evaluate correlation among features **yet** because we can't assume the existing features would end up in the final model. Therefore, a good (effective) practice would be development around 25 to 36 decent features. Then we can work on feature selection. Since everyone of us have access to both market data and news data, let's each work on testing various kinds of features and adding them to [a spreadsheet](https://docs.google.com/spreadsheets/d/1-BHDTqMuoEiPcUVuECs1GRsh49JBgNQ0ZOHqxQftMXs/edit?usp=sharing). Please note that we should only add tested features into the spreadsheet.
+
+#### Submission Interface
+As for submission, let's submit tomorrow night once, so we know where we are at the leader-board. In addition, by understanding the submission interface better (walking through it once), we would then familiarize ourself with how they are testing our models (trust me, it is not that straightforwards).
+
+-Zihan 
+
+
 ### December 7, 2018
 #### Meeting Schedule
 ##### Alpha (Factor) Model - Classical Smart Beta Approach
