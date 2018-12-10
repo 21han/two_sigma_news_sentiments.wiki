@@ -1,3 +1,25 @@
+### December 10, 2018
+#### Portfolio Optimization Model (continued from December 7)
+##### Model 1:
+•	The optimizer is robust in the sense that it introduces penalty to penalize concentrated portfolios. More specifically, by setting lower bounds and upper bounds on the proportion of asset classes (or sectors)
+•	The optimizer is run on the pairwise weights, rather than directly on the asset weights, thus needing a “transfer matrix”
+•	Optimization algorithms (in MATLAB): ‘bfgs’, ‘interior-point’, ‘sqp’
+•	There are long-term and short-term covariance matrix on the assets
+•	Choose different lambda (risk-aversion level) to optimize Sharpe ratio
+•	Benchmark mean-variance optimization with minimum variance portfolio
+•	Optimization convergence test and starting point check
+##### Model 2:
+•	Optimization under a set of inequality constraints: active-set method (a two-phase iterative algorithm that provides an estimate of the active set at the solution)
+•	For a more complete set of constraints, see Barra Optimizer User Guide
+•	More on active-set method: well-suited for “warm starts”, where a good initial estimate of the optimal active set is used to start the algorithm
+•	Mean-variance optimization can be re-formulated as maximizing expected returns under the portfolio variance target constraint
+##### Model 3:
+•	Assume a factor model for the returns in order to estimate the covariance matrix of asset returns (ref. Computing the Nearest Correlation Matrix)
+•	The factor model structure helps to simplify the optimization problem, easily implemented in the industrial optimizer Mosek
+•	Factor model cover only atomic securities, i.e. does not directly apply to composite assets like indices or ETFs
+•	Hedging basket: find the holdings that minimizes the distance to the benchmark portfolio, e.g. optimal basket of ETFs
+
+
 ### December 8, 2018
 #### Development Plan
 George and I(Zihan) have discussed briefly in the morning (Saturday). The current focus should be on building good features. When examining a single factor predicting power, let's use the following code (George's [notebook](https://github.com/gzhami/two_sigma_news_sentiments/blob/69e58ea77b29ccb0c9b3dd0dcc45260f32f8fce2/Two%20Sigma%20Competition%20-%20Technical%20Analysis.ipynb) contains more details):
