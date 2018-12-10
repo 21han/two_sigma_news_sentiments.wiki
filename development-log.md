@@ -1,4 +1,9 @@
 ### December 10, 2018
+#### Covariance Matrix Forecasting Model (continued from December 7)
+* The model applies EWMA to produce forecasts of volatility and correlations   
+* Use an exponential decay factor of 0.99 to target an investment horizon of 3-6 months   
+* For detailed methodology see [RiskMetrics Technical Document ](http://eprints.ma.man.ac.uk/232/1/c..._ep2006_70.pdf)   
+
 #### Portfolio Optimization Model (continued from December 7)
 ##### Model 1:
 * The optimizer is robust in the sense that it introduces penalty to penalize concentrated portfolios. More specifically, by setting lower bounds and upper bounds on the proportion of asset classes (or sectors)   
@@ -18,7 +23,6 @@
 * The factor model structure helps to simplify the optimization problem, easily implemented in the industrial optimizer Mosek   
 * Factor model cover only atomic securities, i.e. does not directly apply to composite assets like indices or ETFs   
 * Hedging basket: find the holdings that minimizes the distance to the benchmark portfolio, e.g. optimal basket of ETFs   
-
 
 ### December 8, 2018
 #### Development Plan
