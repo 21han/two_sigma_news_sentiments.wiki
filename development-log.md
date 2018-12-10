@@ -14,7 +14,7 @@
 * More on active-set method: well-suited for “warm starts”, where a good initial estimate of the optimal active set is used to start the algorithm   
 * Mean-variance optimization can be re-formulated as maximizing expected returns under the portfolio variance target constraint   
 ##### Model 3:
-* Assume a factor model for the returns in order to estimate the covariance matrix of asset returns (ref. Computing the Nearest Correlation Matrix)   
+* Assume a factor model for the returns in order to estimate the covariance matrix of asset returns (ref. [Computing the Nearest Correlation Matrix](http://eprints.ma.man.ac.uk/232/1/c..._ep2006_70.pdf))   
 * The factor model structure helps to simplify the optimization problem, easily implemented in the industrial optimizer Mosek   
 * Factor model cover only atomic securities, i.e. does not directly apply to composite assets like indices or ETFs   
 * Hedging basket: find the holdings that minimizes the distance to the benchmark portfolio, e.g. optimal basket of ETFs   
