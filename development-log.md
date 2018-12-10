@@ -1,7 +1,7 @@
 ### December 10, 2018
 #### Portfolio Optimization Model (continued from December 7)
 ##### Model 1:
-•	The optimizer is robust in the sense that it introduces penalty to penalize concentrated portfolios. More specifically, by setting lower bounds and upper bounds on the proportion of asset classes (or sectors)
+•	The optimizer is robust in the sense that it introduces penalty to penalize concentrated portfolios. More specifically, by setting lower bounds and upper bounds on the proportion of asset classes (or sectors)   
 •	The optimizer is run on the pairwise weights, rather than directly on the asset weights, thus needing a “transfer matrix”
 •	Optimization algorithms (in MATLAB): ‘bfgs’, ‘interior-point’, ‘sqp’
 •	There are long-term and short-term covariance matrix on the assets
