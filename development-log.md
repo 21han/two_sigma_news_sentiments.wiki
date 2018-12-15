@@ -2,7 +2,8 @@
 #### Covariance Matrix Forecasting Model (continued from December 7)
 * The model applies EWMA to produce forecasts of volatility and correlations   
 * Use an exponential decay factor of 0.99 to target an investment horizon of 3-6 months   
-* For detailed methodology see [RiskMetrics Technical Document ](http://eprints.ma.man.ac.uk/232/1/c..._ep2006_70.pdf)   
+* For detailed methodology see [RiskMetrics Technical Document ](http://eprints.ma.man.ac.uk/232/1/c..._ep2006_70.pdf)
+* Theoretical justification of EWMA: [see here](https://stats.stackexchange.com/questions/126116/is-a-weighted-average-of-two-correlation-matrices-again-a-correlation-matrix)  
 
 #### Portfolio Optimization Model (continued from December 7)
 ##### Model 1:
